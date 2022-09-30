@@ -528,12 +528,12 @@ gcc - Any IDE supports C & C++ Programming, support all your cross tool chain
 In the Development Bundle, We included IEC 60870-5 part 101 Protocol Server  Client Simulator, Windows and Linux SDK, C# projects, Doxygen documentation and Raspberry Pi, BeagleBone Demo library.
 
 
-[FreyrSCADA-IEC-60870-5-101-Client-Interoperability.pdf](https://github.com/FreyrSCADA/IEC-60870-5-101/files/9681412/FreyrSCADA-IEC-60870-5-101-Client-Interoperability.pdf)
+[IEC-60870-5 101 Protocol Client Master Interoperability Document](https://github.com/FreyrSCADA/IEC-60870-5-101/files/9681412/FreyrSCADA-IEC-60870-5-101-Client-Interoperability.pdf)
 
-[FreyrSCADA-IEC-60870-5-101-Client-Simulator-User-Manual.pdf](https://github.com/FreyrSCADA/IEC-60870-5-101/files/9681413/FreyrSCADA-IEC-60870-5-101-Client-Simulator-User-Manual.pdf)
+[IEC-60870-5-101 Protocol Master Client Simulator User Manual](https://github.com/FreyrSCADA/IEC-60870-5-101/files/9681413/FreyrSCADA-IEC-60870-5-101-Client-Simulator-User-Manual.pdf)
 
-[FreyrSCADA-IEC-60870-5-101-Server-Interoperability.pdf](https://github.com/FreyrSCADA/IEC-60870-5-101/files/9681414/FreyrSCADA-IEC-60870-5-101-Server-Interoperability.pdf)
+[IEC-60870-5 101 Protocol Server Slave IED RTU Interoperability Document](https://github.com/FreyrSCADA/IEC-60870-5-101/files/9681414/FreyrSCADA-IEC-60870-5-101-Server-Interoperability.pdf)
 
-[FreyrSCADA-IEC-60870-5-101-Server-Simulator-User-Manual.pdf](https://github.com/FreyrSCADA/IEC-60870-5-101/files/9681415/FreyrSCADA-IEC-60870-5-101-Server-Simulator-User-Manual.pdf)
+[IEC-60870-5-101 Protocol IED RTU Server Simulator User Manual](https://github.com/FreyrSCADA/IEC-60870-5-101/files/9681415/FreyrSCADA-IEC-60870-5-101-Server-Simulator-User-Manual.pdf)
 
-[ReadMe-IEC101-Development-Bundle.pdf](https://github.com/FreyrSCADA/IEC-60870-5-101/files/9681416/ReadMe-IEC101-Development-Bundle.pdf)
+[Download Free IEC 101 Protocol](https://github.com/FreyrSCADA/IEC-60870-5-101/files/9681416/ReadMe-IEC101-Development-Bundle.pdf)
